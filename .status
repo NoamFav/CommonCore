@@ -1,0 +1,37 @@
+# path (relative to repo root)  status: done | wip | todo | fail
+
+ProfExp/ft_resume            todo
+
+AI/AgentSmith                todo
+AI/RAG                       todo
+AI/call_me_maybe             todo
+
+Algorithmics/FlyIn           todo
+Algorithmics/Push_Swap       done
+
+OOP/A_maze_ing               todo
+OOP/CodeCultivation          done
+OOP/CodeNexus                done
+OOP/CosmicData               wip
+OOP/DataArchivist            done
+OOP/DataDeck                 wip
+OOP/DataQuest                done
+OOP/FuncMage                 wip
+OOP/GardenGuardian           done
+OOP/GrowingCode              done
+OOP/Pacman                   todo
+OOP/TheCodex                 done
+OOP/TheMatrix                wip
+
+ProgFund/Libnf               done
+ProgFund/Push_Swap           done
+
+SysNet/Born2beRoot           done
+SysNet/Inception             todo
+SysNet/Net_Practice          wip
+
+SysNetProg/Codexion          todo
+SysNetProg/TheAnswerProtocol todo
+SysNetProg/tree_nity         todo
+
+WebProg/Ft_transcendance     todo
