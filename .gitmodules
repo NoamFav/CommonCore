@@ -1,7 +1,3 @@
-[submodule "ProgFund/Libnf"]
-	path = ProgFund/Libnf
-    url = https://github.com/NoamFav/libnf.git
-
 [submodule "ProfExp/ft_resume"]
     path = ProfExp/ft_resume
     url = https://github.com/NoamFav/Resume.git

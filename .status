@@ -23,7 +23,9 @@ OOP/Pacman                   todo
 OOP/TheCodex                 done
 OOP/TheMatrix                wip
 
-ProgFund/Libnf               done
+ProgFund/GetNextLine         done
+ProgFund/Printf              done
+ProgFund/Libft               done
 ProgFund/Push_Swap           done
 
 SysNet/Born2beRoot           done
