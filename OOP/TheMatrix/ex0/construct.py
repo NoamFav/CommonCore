@@ -21,7 +21,8 @@ if __name__ == "__main__":
     )
 
     print(
-        f"Current Python: {py_exe}\nVirtual Environment: {py_env}\n",
+        f"Current Python: {py_exe}\nVirtual Environment: {py_env}\n"
+        + (f"Environment Path: {sys.prefix}\n" if in_venv else ""),
     )
 
     print(
