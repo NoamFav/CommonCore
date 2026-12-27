@@ -9,8 +9,7 @@ DEPS: dict[str, str] = {
 
 
 def check_deps() -> bool:
-    missing: list[str] = []
-    for name, desc in DEPS.items():
+    missing: list[str] = [] for name, desc in DEPS.items():
         try:
             mod = importlib.import_module(name)
             print(f"[OK] {name} ({mod.__version__}) - {desc}")
